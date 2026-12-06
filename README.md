@@ -1,6 +1,6 @@
 ## Hi there 👋
 <div id="header" align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdHRyYzB0dDdybzJjbHEwbG51NzlqMWg4MTZyNGo4a3B2YjBma2ZvYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/gSQp32H82WETR5EFO6/giphy.gif" width="100"/>
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdHRyYzB0dDdybzJjbHEwbG51NzlqMWg4MTZyNGo4a3B2YjBma2ZvYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/tphCApwvdtC1VJabZ1/giphy.gif" width="100"/>
 </div>
 <!--
 **yaponamat/yaponamat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
